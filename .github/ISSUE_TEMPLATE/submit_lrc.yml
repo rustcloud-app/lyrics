@@ -1,0 +1,27 @@
+name: Отправить LRC-текст
+description: Добавить или обновить синхронизированный текст для трека по SoundCloud track_id.
+labels: [lrc]
+body:
+  - type: input
+    id: track_id
+    attributes:
+      label: SoundCloud track_id
+      description: Только числовой ID трека из RustCloud.
+      placeholder: "123456789"
+    validations:
+      required: true
+  - type: textarea
+    id: lrc
+    attributes:
+      label: Содержимое .lrc
+      description: Вставьте текст из буфера обмена (кнопка «В базу LRC» копирует его автоматически).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Комментарий
+      description: Источник (ручная правка, lrclib.net, GigaAM или Whisper).
+    validations:
+      required: false
