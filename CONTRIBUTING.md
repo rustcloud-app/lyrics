@@ -1,5 +1,7 @@
 # Как добавить или исправить `.lrc`
 
+**Русский** · [English](CONTRIBUTING.en.md)
+
 Этот репозиторий принимает синхронизированные тексты для [RustCloud](https://github.com/rustcloud-app/RustCloud). Один файл соответствует одному треку по числовому `track_id` из SoundCloud.
 
 ## Требования к файлу

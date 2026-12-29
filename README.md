@@ -1,5 +1,7 @@
 # База LRC для RustCloud
 
+**Русский** · [English](README.en.md)
+
 Публичное хранилище синхронизированных текстов `.lrc` для [RustCloud](https://github.com/rustcloud-app/RustCloud).
 
 Файлы привязаны к числовому SoundCloud `track_id`, а не к названию. Это исключает совпадение текста с ремиксом, slowed-версией или перезаливом.
